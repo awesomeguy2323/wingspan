@@ -1,0 +1,18 @@
+duration 22.000 s, 48000 Hz stereo
+integrated loudness -16.09 LUFS
+true peak -1.79 dBTP
+sample peak -1.81 dBFS
+clipped samples 0
+alone      rms  -35.0 dB  peak  -17.9 dB
+listening  rms  -38.9 dB  peak  -17.4 dB
+hunter     rms  -26.4 dB  peak  -10.0 dB
+dive       rms  -23.3 dB  peak   -6.2 dB
+last       rms  -25.7 dB  peak   -8.0 dB
+snap       rms  -17.0 dB  peak   -3.5 dB
+eyes       rms  -14.4 dB  peak   -1.8 dB
+flight     rms  -19.3 dB  peak   -6.5 dB
+fold       rms  -26.1 dB  peak   -9.8 dB
+small      rms  -34.6 dB  peak  -18.3 dB
+stem music     peak before master    0.6 dB
+stem ambience  peak before master  -15.0 dB
+stem effects   peak before master   -0.5 dB

@@ -1,0 +1,10 @@
+# Python 3.12 used. Blender 5.1 brings its own Python and NumPy for the 3-D stage.
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+numba==0.68.1
+soundfile==0.14.0
+pyloudnorm==0.2.0
+openexr==3.5.5
+mido==1.3.3
